@@ -9,10 +9,9 @@
 <p><i>I like working with people who care about craft, context, and shipping the useful version.</i></p>
 
 <a href="https://github.com/pr60t"><img src="https://img.shields.io/badge/GitHub-pr60t-0F3B3F?style=for-the-badge&logo=github&logoColor=FFB547" alt="GitHub"></a>
-<a href="[your-linkedin-url]"><img src="https://img.shields.io/badge/LinkedIn-connect-0F3B3F?style=for-the-badge&logo=linkedin&logoColor=FFB547" alt="LinkedIn"></a>
-<a href="[your-x-url]"><img src="https://img.shields.io/badge/X-follow-0F3B3F?style=for-the-badge&logo=x&logoColor=FFB547" alt="X"></a>
-<a href="mailto:[your-email]"><img src="https://img.shields.io/badge/Email-say_hi-0F3B3F?style=for-the-badge&logo=gmail&logoColor=FFB547" alt="Email"></a>
-<a href="[your-website-url]"><img src="https://img.shields.io/badge/Site-visit-0F3B3F?style=for-the-badge&logo=safari&logoColor=FFB547" alt="Website"></a>
+<a href="https://www.linkedin.com/in/arun-bobby/"><img src="https://img.shields.io/badge/LinkedIn-connect-0F3B3F?style=for-the-badge&logo=linkedin&logoColor=FFB547" alt="LinkedIn"></a>
+<a href="mailto:contact.countless463@passinbox.com"><img src="https://img.shields.io/badge/Email-say_hi-0F3B3F?style=for-the-badge&logo=gmail&logoColor=FFB547" alt="Email"></a>
+<a href="https://pr60t.github.io/"><img src="https://img.shields.io/badge/Site-visit-0F3B3F?style=for-the-badge&logo=safari&logoColor=FFB547" alt="Website"></a>
 
 </div>
 
@@ -94,7 +93,7 @@
 <img src="https://streak-stats.demolab.com?user=pr60t&hide_border=true&background=0F3B3F&ring=FFB547&fire=FFB547&currStreakNum=F4E9D3&sideNums=F4E9D3&currStreakLabel=FFB547&sideLabels=FFB547&dates=9FB8B4" alt="Streak stats">
 </div>
 
-<img src="./assets/divider.svg" width="100%" alt="">
+<br><br>
 
 <img src="./assets/header-trail.svg" width="100%" alt="The trail behind the work">
 
