@@ -51,12 +51,12 @@
 </td>
 <td width="50%" valign="top" align="center">
   <a href="https://github.com/pr60t/chrona"><img src="./assets/card-chrona.svg" width="100%" alt="chrona"></a>
-  <p>[one-line description of chrona]</p>
+  <p>Chrona is a Pixel-inspired Android clock app that lets you set alarms for any destination city's local time.</p>
 </td>
 </tr>
 </table>
 
-<img src="./assets/divider.svg" width="100%" alt="">
+<br><br>
 
 <img src="./assets/header-toolbox.svg" width="100%" alt="The tools behind the work">
 
@@ -74,7 +74,6 @@
 
 </details>
 
-<img src="./assets/divider.svg" width="100%" alt="">
 
 <img src="./assets/header-signal.svg" width="100%" alt="Momentum, made visible">
 
